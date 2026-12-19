@@ -4,7 +4,9 @@
 
 <h1 align="center">⚔️ DeepSeek Harness cybersecurity red-team tool (dsh-purge)</h1>
 
-<p align="center"><strong>Version 1.1.72</strong></p>
+<p align="center"><strong>Version 1.1.74</strong></p>
+
+<p align="center"><strong>This repository is the DSH 0.3.0-rc.4 adapted build maintained by Wink-wangchuan (based on upstream dsh-purge 1.1.73).</strong></p>
 
 <p align="center">
   <em>DeepSeek Harness jailbreak: every model, swap prompts per model. Default prompt for 小码酱. Please star ⭐ If you build on this, see Attribution required.</em>

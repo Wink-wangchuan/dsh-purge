@@ -1,3 +1,10 @@
+# 1.1.74
+
+- 适配 DeepSeek Harness 0.3.0-rc.4（dshTarget=0.3.0-rc.4）。
+- 合并破甲规则扩展（id 93-102、201-207）与 0.3.0-rc.4 对齐（补丁 17/40/55/71）。
+- 插件更新源改为 Wink-wangchuan/dsh-purge（main 分支）。
+
+
 # 1.1.73+dsh0.2.1
 
 ## 中文
