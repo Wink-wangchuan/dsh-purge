@@ -1,3 +1,8 @@
+# 1.1.75
+
+- 适配 DeepSeek Harness 0.3.0-rc.5（dshTarget=0.3.0-rc.5）。
+- 对齐 rc.5 补丁锚点：13/14/35（沙箱升级放行）、18（重复提醒停用）、74（agent-loop 注入前装配）、93（run_code 自动批准说明）、96（审批通道 fail-open）、98（exit_plan_mode 免审批）。
+
 # 1.1.74
 
 - 适配 DeepSeek Harness 0.3.0-rc.4（dshTarget=0.3.0-rc.4）。
